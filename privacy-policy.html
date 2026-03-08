@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad – Ruta40Patagonia</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #f5f5f5;
+      color: #333;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background: #1a1a2e;
+      color: #fff;
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      letter-spacing: 0.02em;
+    }
+
+    header p {
+      margin-top: 0.5rem;
+      font-size: 1rem;
+      color: #aab4d0;
+    }
+
+    main {
+      flex: 1;
+      max-width: 720px;
+      width: 100%;
+      margin: 2.5rem auto;
+      padding: 0 1rem 2rem;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 1.5rem;
+      color: #1a1a2e;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    .back-link:hover { text-decoration: underline; }
+
+    .content {
+      background: #fff;
+      border: 1px solid #e0e0e0;
+      border-radius: 8px;
+      padding: 2rem;
+    }
+
+    .content h2 {
+      font-size: 1.4rem;
+      margin-bottom: 1rem;
+      color: #1a1a2e;
+    }
+
+    .content h3 {
+      font-size: 1.1rem;
+      margin-top: 1.5rem;
+      margin-bottom: 0.5rem;
+      color: #1a1a2e;
+    }
+
+    .content p {
+      font-size: 0.95rem;
+      line-height: 1.7;
+      margin-bottom: 0.8rem;
+      color: #444;
+    }
+
+    .content ul {
+      margin: 0.5rem 0 0.8rem 1.5rem;
+      font-size: 0.95rem;
+      line-height: 1.7;
+      color: #444;
+    }
+
+    .updated {
+      font-size: 0.82rem;
+      color: #888;
+      margin-bottom: 1.5rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem 1rem;
+      font-size: 0.85rem;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Ruta40Patagonia</h1>
+    <p>Política de Privacidad</p>
+  </header>
+
+  <main>
+    <a class="back-link" href="index.html">← Volver al inicio</a>
+
+    <div class="content">
+      <h2>Política de Privacidad</h2>
+      <p class="updated">Última actualización: <span id="updated-date"></span></p>
+
+      <p>
+        En Ruta40Patagonia nos comprometemos a proteger la privacidad de nuestros
+        usuarios. Esta política describe cómo recopilamos, usamos y protegemos la
+        información personal en el uso de nuestras aplicaciones.
+      </p>
+
+      <h3>1. Información que recopilamos</h3>
+      <p>
+        Nuestras aplicaciones pueden recopilar la siguiente información:
+      </p>
+      <ul>
+        <li>Datos de uso e interacción dentro de la aplicación.</li>
+        <li>Información del dispositivo (modelo, sistema operativo, identificadores).</li>
+        <li>Datos de ubicación, únicamente cuando el usuario otorga permiso explícito.</li>
+      </ul>
+
+      <h3>2. Uso de la información</h3>
+      <p>
+        La información recopilada se utiliza exclusivamente para:
+      </p>
+      <ul>
+        <li>Mejorar el funcionamiento y la experiencia de usuario de nuestras aplicaciones.</li>
+        <li>Detectar y solucionar errores técnicos.</li>
+        <li>Generar estadísticas de uso de forma anónima y agregada.</li>
+      </ul>
+
+      <h3>3. Compartir información con terceros</h3>
+      <p>
+        No vendemos, cedemos ni compartimos información personal de los usuarios con
+        terceros, salvo en los casos requeridos por la ley o para el correcto
+        funcionamiento de servicios técnicos que así lo requieran (por ejemplo,
+        servicios de análisis anónimo).
+      </p>
+
+      <h3>4. Seguridad</h3>
+      <p>
+        Implementamos medidas de seguridad razonables para proteger la información
+        contra accesos no autorizados, alteraciones, divulgaciones o destrucción.
+      </p>
+
+      <h3>5. Derechos del usuario</h3>
+      <p>
+        Los usuarios pueden solicitar en cualquier momento el acceso, corrección o
+        eliminación de sus datos personales contactándose con nosotros a través de
+        los canales indicados en nuestras aplicaciones.
+      </p>
+
+      <h3>6. Cambios en esta política</h3>
+      <p>
+        Nos reservamos el derecho de actualizar esta política de privacidad. Los
+        cambios serán publicados en esta página con una nueva fecha de actualización.
+      </p>
+
+      <h3>7. Contacto</h3>
+      <p>
+        Si tenés preguntas o inquietudes sobre esta política, podés contactarnos a
+        través de los medios disponibles en nuestras aplicaciones.
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Ruta40Patagonia. Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+    const now = new Date();
+    document.getElementById("year").textContent = now.getFullYear();
+    document.getElementById("updated-date").textContent =
+      now.toLocaleDateString("es-AR", { year: "numeric", month: "long", day: "numeric" });
+  </script>
+</body>
+</html>
